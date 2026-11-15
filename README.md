@@ -184,28 +184,6 @@
 
 ### 
 
-### \## 📊 GitHub Stats
-
-### 
-
-### <div align="center">
-
-### &#x20; <img height="160" src="https://github-readme-stats.vercel.app/api?username=Girishpuppala\&show\_icons=true\&hide\_border=true\&count\_private=true" alt="GitHub stats"/>
-
-### &#x20; <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Girishpuppala\&layout=compact\&hide\_border=true" alt="Top languages"/>
-
-### &#x20; <br/>
-
-### &#x20; <img src="https://streak-stats.demolab.com?user=Girishpuppala\&hide\_border=true" alt="GitHub streak"/>
-
-### </div>
-
-### 
-
-### \---
-
-### 
-
 ### <div align="center">
 
 ### &#x20; <i>Thanks for visiting! ⭐ Star a repo if you find it useful.</i>
