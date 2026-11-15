@@ -2,7 +2,7 @@
 
 ### 
 
-### \# Hi, I'm Girish Puppala 👋
+### \# Hi, I'm Girish Kumar Puppala 👋
 
 ### 
 
@@ -30,9 +30,7 @@
 
 ### <p>
 
-### &#x20; <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white" alt="LinkedIn"/></a>
-
-### &#x20; <a href="mailto:girishpuppala17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white" alt="Email"/></a>
+### &#x20; <a href="https://www.linkedin.com/in/girishkumar9010/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white" alt="LinkedIn"/></a>
 
 ### </p>
 
@@ -54,7 +52,7 @@
 
 ### \- 🤖 Building with \*\*LLMs\*\*: OpenAI, Claude and Gemini APIs, plus local models through Ollama
 
-### \- ☕ Strong foundation in \*\*Java programming\*\*: OOP, data structures and building applications
+### \- ☕ Strong foundation in \*\*Python \& Java programming\*\*: OOP, data structures and building applications
 
 ### \- 🗄️ Skilled in \*\*Database Management Systems\*\*: SQL, schema design, normalization, query writing
 
@@ -76,13 +74,13 @@
 
 ### 
 
-### !\[Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
+### <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white" alt="Java"/>
 
-### !\[Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+### <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white" alt="Python"/>
 
-### !\[SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=databricks\&logoColor=white)
+### <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=databricks\&logoColor=white" alt="SQL"/>
 
-### !\[JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+### <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black" alt="JavaScript"/>
 
 ### 
 
@@ -90,17 +88,17 @@
 
 ### 
 
-### !\[OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square\&logo=openai\&logoColor=white)
+### <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square\&logo=openai\&logoColor=white" alt="OpenAI"/>
 
-### !\[Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square\&logo=anthropic\&logoColor=white)
+### <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square\&logo=anthropic\&logoColor=white" alt="Claude"/>
 
-### !\[Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)
+### <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white" alt="Gemini"/>
 
-### !\[Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square\&logo=ollama\&logoColor=white)
+### <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square\&logo=ollama\&logoColor=white" alt="Ollama"/>
 
-### !\[Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)
+### <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white" alt="Jupyter"/>
 
-### !\[pandas](https://img.shields.io/badge/pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
+### <img src="https://img.shields.io/badge/pandas-150458?style=flat-square\&logo=pandas\&logoColor=white" alt="pandas"/>
 
 ### 
 
@@ -108,13 +106,13 @@
 
 ### 
 
-### !\[PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
+### <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white" alt="PostgreSQL"/>
 
-### !\[Oracle](https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat-square\&logo=oracle\&logoColor=white)
+### <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat-square\&logo=oracle\&logoColor=white" alt="Oracle"/>
 
-### !\[MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
+### <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white" alt="MySQL"/>
 
-### !\[DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square\&logo=duckdb\&logoColor=black)
+### <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square\&logo=duckdb\&logoColor=black" alt="DuckDB"/>
 
 ### 
 
@@ -122,17 +120,17 @@
 
 ### 
 
-### !\[Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+### <img src="https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white" alt="Git"/>
 
-### !\[GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
+### <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white" alt="GitHub"/>
 
-### !\[VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)
+### <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white" alt="VS Code"/>
 
-### !\[Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square\&logo=cursor\&logoColor=white)
+### <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square\&logo=cursor\&logoColor=white" alt="Cursor"/>
 
-### !\[Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square\&logo=eclipseide\&logoColor=white)
+### <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square\&logo=eclipseide\&logoColor=white" alt="Eclipse"/>
 
-### !\[Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)
+### <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white" alt="Node.js"/>
 
 ### 
 
