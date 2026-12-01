@@ -150,7 +150,7 @@
 
 ### | --- | --- | --- |
 
-### | \[\*\*PROJECT-NAME-1\*\*](https://github.com/Girishpuppala/PROJECT-NAME-1) | AI project, e.g. a chatbot that answers questions about your documents | Python, Gemini API |
+| [**llm-gateway**](https://github.com/Girishpuppala/llm-gateway) | One API for OpenAI, Claude and local Ollama models, with validation, API-key auth and tests | FastAPI, Docker, Python |
 
 ### | \[\*\*PROJECT-NAME-2\*\*](https://github.com/Girishpuppala/PROJECT-NAME-2) | Java project, e.g. a management system with a full CRUD interface | Java, JDBC, SQL |
 
