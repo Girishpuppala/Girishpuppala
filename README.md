@@ -39,6 +39,7 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
 
 **AI & Machine Learning**
@@ -93,7 +94,7 @@
 
 ## 💬 Ask Me About
 
-☕ Java programming &nbsp;•&nbsp; 🗄️ Database design & SQL &nbsp;•&nbsp; 🤖 Getting started with LLM APIs
+🐍 Python Programming &nbsp;•&nbsp; ☕ Java programming &nbsp;•&nbsp; 🗄️ Database design & SQL &nbsp;•&nbsp; 🤖 Getting started with LLM APIs
 
 ## 🤝 Let's Work Together
 
