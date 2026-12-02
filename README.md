@@ -22,7 +22,7 @@
 ---
 
 ## 👨‍💻 About Me
-
+- ☁️ **AWS Certified Solutions Architect – Associate**: building and deploying AI apps on the cloud
 - 💼 **Actively looking for opportunities** in AI Engineering, Software Development and Data/Database roles
 - 🤖 Building with **LLMs**: OpenAI, Claude and Gemini APIs, plus local models through Ollama
 - ☕ Strong foundation in **Python & Java programming**: OOP, data structures and building applications
@@ -59,6 +59,7 @@
 
 **Tools & Platforms**
 
+<img src="https://img.shields.io/badge/AWS%20Solutions%20Architect-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Solutions Architect"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
@@ -67,7 +68,17 @@
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 
 ---
+## 🏅 Certifications
 
+<a href="https://www.credly.com/badges/979637ec-7289-4db9-ac78-f3ad893c827b/public_url">
+  <img src="https://images.credly.com/size/680x680/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="130" alt="AWS Certified Solutions Architect – Associate"/>
+</a>
+
+**AWS Certified Solutions Architect – Associate**: designing secure, scalable and cost-efficient systems on AWS.
+
+---
+
+---
 ## 🚀 Featured Projects
 
 <!-- Replace these with your real repos. One line each: what it does + the tech. -->
