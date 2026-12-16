@@ -5,7 +5,7 @@
 ### Aspiring AI Engineer · Java Developer · Database Enthusiast
  
 <p>
-  I build practical software with <b>Java</b> and <b>Python</b>, design reliable <b>databases</b>,<br/>
+  I build practical software with <b>Python</b> and <b>Java</b>, design reliable <b>databases</b>,<br/>
   and I'm now focused on <b>AI Engineering</b>: turning large language models into real, useful applications.
 </p>
  
