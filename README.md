@@ -2,11 +2,11 @@
  
 # Hi, I'm Girish Kumar Puppala 👋
  
-### Aspiring AI Engineer · Java Developer · Database Enthusiast
+### AI/ML Engineer · RAG & Generative AI · MLOps on AWS
  
 <p>
-  I build practical software with <b>Python</b> and <b>Java</b>, design reliable <b>databases</b>,<br/>
-  and I'm now focused on <b>AI Engineering</b>: turning large language models into real, useful applications.
+  I build production <b>machine learning</b> and <b>Generative AI</b> systems: <b>RAG</b> applications, hybrid vector search,<br/>
+  LLM evaluation and <b>MLOps</b> pipelines, with 3+ years across financial services and healthcare.
 </p>
  
 <p>
@@ -22,56 +22,64 @@
 ---
  
 ## 👨‍💻 About Me
-- ☁️ **AWS Certified Solutions Architect – Associate**: building and deploying AI apps on the cloud
-- 💼 **Actively looking for opportunities** in AI Engineering, Software Development and Data/Database roles
-- 🤖 Building with **LLMs**: OpenAI, Claude and Gemini APIs, plus local models through Ollama
-- ☕ Strong foundation in **Python & Java programming**: OOP, data structures and building applications
-- 🗄️ Skilled in **Database Management Systems**: SQL, schema design, normalization, query writing
-- 👯 **Open to collaborate** on AI Engineering projects
-- 🔨 Currently building: **RAG systems** with hybrid search, reranking and evals. Latest: [**DocuMind**](https://github.com/Girishpuppala/documind)
-- 🌱 Currently learning: **AI agents, prompt engineering and LLM evaluation**
+- 💼 **AI/ML Engineer at J.P. Morgan Chase**: built hybrid BM25 + vector retrieval that raised Hit Rate@10 from **71% to 94%**, cut p95 latency from **4.2s to 2.3s**, shrank LLM prompts by **32%**, and added NeMo Guardrails and Arize Phoenix tracing
+- 🏥 **Previously ML Engineer at Medvora Healthcare**: PySpark + AWS EMR pipelines (**42% faster**), XGBoost patient-risk models (**F1 0.88**), SageMaker Pipelines and MLflow
+- ☁️ **AWS Certified Solutions Architect – Associate**
+- 🎓 **MS in Computer Science**, University of Dayton (2025)
+- 🔨 Currently building: [**DocuMind**](https://github.com/Girishpuppala/documind), a cited Q&A app over the 2,840-page USCIS Policy Manual
+- 🌱 Currently learning: **AI agents and LLM evaluation**
+- 🤝 **Open to** AI/ML Engineering roles and collaborations
  
 ---
  
 ## 🛠️ Skills
  
-**Languages**
+**Generative AI & LLMs**
  
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
- 
-**AI & Machine Learning**
- 
-<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
-<img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/>
-<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" alt="RAG"/>
+<img src="https://img.shields.io/badge/LlamaIndex-6E40C9?style=flat-square" alt="LlamaIndex"/>
+<img src="https://img.shields.io/badge/NeMo%20Guardrails-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NeMo Guardrails"/>
+<img src="https://img.shields.io/badge/Ragas-334155?style=flat-square" alt="Ragas"/>
+<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"/>
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API"/>
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
  
-**Databases**
+**Machine Learning & MLOps**
  
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit--learn"/>
+<img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/AWS%20SageMaker-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS SageMaker"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/>
+<img src="https://img.shields.io/badge/Arize%20Phoenix-4B5563?style=flat-square" alt="Arize Phoenix"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI"/>
+ 
+**Data & Search**
+ 
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
+<img src="https://img.shields.io/badge/AWS%20EMR-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS EMR"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant"/>
+<img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle SQL"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
 <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"/>
-<img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
  
-**Tools & Platforms**
+**Languages & Tools**
  
-<img src="https://img.shields.io/badge/AWS%20Solutions%20Architect-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Solutions Architect"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor"/>
-<img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white" alt="Eclipse"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
  
 ---
 ## 🏅 Certifications
@@ -95,11 +103,11 @@
  
 ## 💬 Ask Me About
  
-🐍 Python programming &nbsp;•&nbsp; ☕ Java programming &nbsp;•&nbsp; 🗄️ Database design & SQL &nbsp;•&nbsp; 🤖 Building with LLM APIs &nbsp;•&nbsp; 🔎 RAG & vector search
+🔎 RAG & hybrid search &nbsp;•&nbsp; 📏 Evaluating LLM apps &nbsp;•&nbsp; ⚙️ MLOps on AWS &nbsp;•&nbsp; 🐍 Python & PySpark &nbsp;•&nbsp; 🗄️ SQL & database design
  
 ## 🤝 Let's Work Together
  
-I'm looking to **collaborate on AI Engineering projects** and I'm happy to learn from others working in this space.
+I'm open to **AI/ML Engineering roles** and happy to **collaborate** on RAG, LLM evaluation and MLOps projects.
 If you're hiring or building something interesting, **[reach out on LinkedIn](https://www.linkedin.com/in/girishkumar9010/)**.
  
 ---
