@@ -26,7 +26,7 @@ class Girish:
     role        = "AI/ML Engineer @ J.P. Morgan Chase"
     location    = "Ohio, USA"
     focus       = ["RAG", "Hybrid Search", "LLM Evaluation", "MLOps"]
-    stack       = ["Python", "LlamaIndex", "Qdrant", "FastAPI", "AWS SageMaker", "PySpark"]
+    stack       = ["Python", "Go", "LlamaIndex", "Qdrant", "FastAPI", "AWS SageMaker", "PySpark"]
     education   = "MS Computer Science, University of Dayton (2025)"
     certified   = "AWS Certified Solutions Architect – Associate"
     learning    = ["AI agents", "LLM evaluation at scale"]
@@ -77,18 +77,19 @@ class Girish:
 
 Ask a question in plain English and get an answer with **chapter, section and page citations**, or an honest "I don't know."
 
-**▶ [Try the live demo](https://documind-ui-fp79.onrender.com)** · **98% correct** on a 40-question eval
+**▶ [Try the live demo](https://documind-ui-fp79.onrender.com)** · **98% correct** on a 40-question eval · **1.6¢** per answer
 
-- Hybrid search: **BM25-weighted Postgres full-text search + pgvector**, fused with **Reciprocal Rank Fusion**
-- **Cross-encoder reranking**, section-aware chunking, LLM query rewriting
-- Hand-written **tool-calling loop**, per-request **cost and latency tracking** (about $0.01 per answer)
-- **LLM-as-judge evals** that caught two silent bugs and showed reranking *hurt* accuracy (90% vs 98%), so it's off
-- Deployed on Render + Neon with rate limits; **54 automated tests**
+- Hybrid search: **BM25-weighted Postgres full-text search + pgvector**, fused with **Reciprocal Rank Fusion**, plus LLM query rewriting
+- **Self-check**: a second model verifies every sentence against the sources (false alarms tuned from 79% to 10%)
+- **Auto route**: tries a free Groq model first and escalates to Claude only when the check fails
+- **LLM-as-judge evals in GitHub Actions** that caught a silent bug costing 20 points and showed reranking *hurt* accuracy (90% vs 98%)
+- **Langfuse** tracing, private uploads, an OPT dates calculator, **85 tests**; live on Render + Neon
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
@@ -100,10 +101,10 @@ Ask a question in plain English and get an answer with **chapter, section and pa
 
 A single FastAPI chat endpoint that lets any app switch between cloud and local LLMs by changing one field.
 
-- One request and response format across **three providers**
-- **SSE streaming** for token-by-token replies
+- One request and response format across **three providers**, hiding their differences in system prompts, token limits, temperature and streaming formats
+- **SSE streaming** that waits for the first token, so a bad key or model returns a real 401/404 instead of a broken stream
 - Unified error handling and optional **API-key auth**
-- Runs with **Docker Compose**, covered by automated tests
+- Runs with **Docker Compose**; **14 tests** in GitHub Actions with providers mocked
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -111,6 +112,43 @@ A single FastAPI chat endpoint that lets any app switch between cloud and local 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗄️ [blobstore](https://github.com/Girishpuppala/blobstore)
+**Content-addressed storage in Go, built for AI pipelines**
+
+Every file is stored once, named by its hash. Identical uploads are free and downloads can be cached forever.
+
+- **Streams** uploads while computing every digest: ~9 KB of memory per 1 MiB uploaded
+- **Hard links** give one file many digest names; no copies
+- **Lock-free races**: the filesystem's atomic `link()` decides which of 64 simultaneous identical uploads wins
+- **Embedding cache** for RAG: unchanged chunks are never re-embedded
+- 20 tests with Go's race detector; benchmarks show SHA-256 at 1.1 GB/s
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔌 [goswitch](https://github.com/Girishpuppala/goswitch)
+**A concurrent Ethernet switch in Go, built to study systems under load**
+
+MAC learning, flooding, aging and per-port bounded queues at simulated line rates, with channels and no mutexes.
+
+- **Isolation**: a port overloaded 10x drops 90%, while a neighboring 90 Mbit/s flow loses **0 frames**
+- **Buffer sizing**: burst drops fall from 64% to 0% as the queue grows from 4 to 128 frames
+- Tests caught **head-of-line blocking** and a pacing bug that delivered 6.1 of 10 Mbit/s
+- ~580,000 frames/s on 2 cores; 16 tests with the race detector
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Concurrency](https://img.shields.io/badge/Concurrency-channels-334155?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </td>
 </tr>
@@ -127,9 +165,9 @@ flowchart LR
     N --> V[pgvector<br/>semantic search]
     K --> F[Reciprocal Rank Fusion]
     V --> F
-    F --> R[Cross-encoder rerank]
-    R --> L[LLM answer<br/>with tool calling]
-    L --> A[Answer + section/page citations]
+    F --> L[LLM answer<br/>from top pages]
+    L --> C[Self-check:<br/>every sentence vs sources]
+    C --> A[Answer + section/page citations]
 ```
 
 </details>
@@ -139,7 +177,7 @@ flowchart LR
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,fastapi,docker,aws,postgres,mysql,redis,sklearn,git,github,gitlab,linux,bash,vscode&perline=8" alt="Tech stack icons"/>
+  <img src="https://skillicons.dev/icons?i=py,go,java,js,fastapi,docker,aws,postgres,mysql,redis,sklearn,git,github,gitlab,linux,bash,vscode&perline=9" alt="Tech stack icons"/>
 </p>
 
 <table align="center">
@@ -152,6 +190,8 @@ flowchart LR
 <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"/>
 <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/>
+<img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square" alt="Langfuse"/>
 </td></tr>
 <tr><td><b>🔎 Search & Data</b></td><td>
 <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant"/>
@@ -175,8 +215,10 @@ flowchart LR
 <img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white" alt="CloudWatch"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
 <img src="https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 </td></tr>
 <tr><td><b>🧩 Apps & APIs</b></td><td>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
@@ -208,9 +250,10 @@ flowchart LR
 
 ## 🌱 Right Now
 
-- 🚀 Shipped **[DocuMind](https://documind-ui-fp79.onrender.com)**: live, cited Q&A over the USCIS Policy Manual, 98% on its eval set
+- 🚀 Shipped **[DocuMind](https://documind-ui-fp79.onrender.com)**: live, cited Q&A over the USCIS Policy Manual, 98% on its eval set, with a self-check and a free-model-first route
+- ⚙️ Built **[blobstore](https://github.com/Girishpuppala/blobstore)** and **[goswitch](https://github.com/Girishpuppala/goswitch)** in Go to go deeper on storage and concurrency
 - 🧠 Going deeper on **AI agents** and **LLM evaluation at scale**
-- 💬 Ask me about **RAG, hybrid search, reranking, LLM evaluation, or MLOps on AWS**
+- 💬 Ask me about **RAG, hybrid search, LLM evaluation, Go concurrency, or MLOps on AWS**
 
 ---
 
