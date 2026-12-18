@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/girishkumar9010/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.credly.com/badges/979637ec-7289-4db9-ac78-f3ad893c827b/public_url"><img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Solutions Architect – Associate"/></a>
-  <a href="https://learn.microsoft.com/api/credentials/share/en-us/GirishKumarPuppala-7711/EE564109CBF12CCB?sharingId=804D5B5FBF98B725"><img src="https://img.shields.io/badge/GitHub-Certified%20Agentic%20AI%20Developer-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Certified: Agentic AI Developer"/></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/GirishKumarPuppala-7711/EE564109CBF12CCB?sharingId=804D5B5FBF98B725"><img src="https://img.shields.io/badge/GitHub-Certified%20Agentic%20AI%20Developer-8250DF?style=for-the-badge&logo=github&logoColor=white&labelColor=6E40C9" alt="GitHub Certified: Agentic AI Developer"/></a>
   <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20Roles-2ea44f?style=for-the-badge" alt="Open to AI/ML roles"/>
 </p>
 
