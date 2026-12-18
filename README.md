@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/girishkumar9010/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.credly.com/badges/979637ec-7289-4db9-ac78-f3ad893c827b/public_url"><img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Solutions Architect – Associate"/></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/GirishKumarPuppala-7711/EE564109CBF12CCB?sharingId=804D5B5FBF98B725"><img src="https://img.shields.io/badge/GitHub-Certified%20Agentic%20AI%20Developer-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Certified: Agentic AI Developer"/></a>
   <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20Roles-2ea44f?style=for-the-badge" alt="Open to AI/ML roles"/>
 </p>
 
@@ -28,7 +29,8 @@ class Girish:
     focus       = ["RAG", "Hybrid Search", "LLM Evaluation", "MLOps"]
     stack       = ["Python", "Go", "LlamaIndex", "Qdrant", "FastAPI", "AWS SageMaker", "PySpark"]
     education   = "MS Computer Science, University of Dayton (2025)"
-    certified   = "AWS Certified Solutions Architect – Associate"
+    certified   = ["AWS Certified Solutions Architect – Associate",
+                   "GitHub Certified: Agentic AI Developer"]
     learning    = ["AI agents", "LLM evaluation at scale"]
     open_to     = "AI/ML Engineering roles and collaborations"
 ```
@@ -240,11 +242,23 @@ flowchart LR
   <b>AWS Certified Solutions Architect – Associate</b><br/>
   Designing secure, scalable and cost-efficient systems on AWS.<br/>
   <a href="https://www.credly.com/badges/979637ec-7289-4db9-ac78-f3ad893c827b/public_url">Verify on Credly →</a>
-  <br/><br/>
-  🎓 <b>Master's in Computer Science</b>, University of Dayton, USA · <i>May 2025</i>
+</td>
+</tr>
+<tr>
+<td align="center" width="160">
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/GirishKumarPuppala-7711/EE564109CBF12CCB?sharingId=804D5B5FBF98B725">
+    <img src="https://skillicons.dev/icons?i=github" width="96" alt="GitHub Certified: Agentic AI Developer"/>
+  </a>
+</td>
+<td>
+  <b>GitHub Certified: Agentic AI Developer (GH-600)</b> · <i>Dec 2026</i><br/>
+  Designing, building and evaluating AI agents: tool use and MCP, memory and state, multi-agent coordination and guardrails.<br/>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/GirishKumarPuppala-7711/EE564109CBF12CCB?sharingId=804D5B5FBF98B725">Verify on Microsoft Learn →</a>
 </td>
 </tr>
 </table>
+
+🎓 <b>Master's in Computer Science</b>, University of Dayton, USA · <i>May 2025</i>
 
 ---
 
