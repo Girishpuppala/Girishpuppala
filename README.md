@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Girishpuppala">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=2C9C8F&center=true&vCenter=true&width=600&lines=Building+RAG+systems+that+cite+sources;Hybrid+search%3A+BM25+%2B+vectors+%2B+rerank;LLM+evaluation%2C+guardrails+%26+tracing;MLOps+on+AWS+SageMaker" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=2C9C8F&center=true&vCenter=true&width=600&lines=Building+AI+agents+that+do+the+work;Building+RAG+systems+that+cite+sources;Hybrid+search%3A+BM25+%2B+vectors+%2B+rerank;LLM+evaluation%2C+guardrails+%26+tracing;MLOps+on+AWS+SageMaker" alt="Typing intro"/>
   </a>
 </p>
 
@@ -20,18 +20,18 @@
 
 ## 👋 About Me
 
-I'm an **AI/ML Engineer** with **3+ years** of experience shipping machine learning and Generative AI systems in **financial services** and **healthcare**. I focus on the part of AI that has to work every day: retrieval that finds the right passage, answers that cite their sources, pipelines that run on schedule, and metrics that prove it.
+I'm an **AI/ML Engineer** with **3+ years** of experience shipping machine learning and Generative AI systems in **financial services** and **healthcare**. I focus on the part of AI that has to work every day: retrieval that finds the right passage, answers that cite their sources, **agents that use tools safely and ask before they act**, pipelines that run on schedule, and metrics that prove it.
 
 ```python
 class Girish:
     role        = "AI/ML Engineer @ J.P. Morgan Chase"
     location    = "Ohio, USA"
-    focus       = ["RAG", "Hybrid Search", "LLM Evaluation", "MLOps"]
+    focus       = ["AI Agents", "RAG", "Hybrid Search", "LLM Evaluation", "MLOps"]
     stack       = ["Python", "Go", "LlamaIndex", "Qdrant", "FastAPI", "AWS SageMaker", "PySpark"]
     education   = "MS Computer Science, University of Dayton (2025)"
     certified   = ["AWS Certified Solutions Architect – Associate",
                    "GitHub Certified: Agentic AI Developer"]
-    learning    = ["AI agents", "LLM evaluation at scale"]
+    learning    = ["Agent frameworks (LangGraph)", "LLM evaluation at scale"]
     open_to     = "AI/ML Engineering roles and collaborations"
 ```
 
@@ -72,6 +72,31 @@ class Girish:
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🤖 [Job Copilot](https://github.com/Girishpuppala/job-copilot)
+**An AI agent for job hunting that does the work, not just answers questions**
+
+Paste a job post and it checks the role (visa, level, years), scores your resume requirement by requirement, **tailors it inside your own PDF** without inventing anything, drafts outreach and tracks the application. It asks before it changes anything.
+
+**▶ [Try the live demo](https://job-copilot-ten-kappa.vercel.app)** · **118 tests + 4 eval suites** in CI · **$0.004** per full run on Haiku
+
+- **Hand-written agent loop**, no framework: streaming tool calls over the Claude API, 8 tools, step and tool-call budgets
+- **Human in the loop**: tracker changes and outreach drafts pause for Approve / Reject
+- **Honest tailoring**: code checks reject rewrites that invent skills, numbers or employers; a PDF comes back as the same PDF with only the rewritten lines changed
+- **Built for untrusted input**: hidden-text stripping, prompt-injection detection, SSRF-safe fetching, a prompt-leak canary and no send tool
+- **Evals that found real bugs**: on 20 hand-labelled job posts the parser read 96% of fields right on its first run (85% on unseen real posts); each miss became a regression test
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📚 [DocuMind](https://github.com/Girishpuppala/documind)
@@ -83,7 +108,8 @@ Ask a question in plain English and get an answer with **chapter, section and pa
 
 - Hybrid search: **BM25-weighted Postgres full-text search + pgvector**, fused with **Reciprocal Rank Fusion**, plus LLM query rewriting
 - **Self-check**: a second model verifies every sentence against the sources (false alarms tuned from 79% to 10%)
-- **Auto route**: tries a free Groq model first and escalates to Claude only when the check fails
+- **Agentic fallbacks**: when the manual doesn't cover a question, Claude runs its own web searches limited to official .gov sites (with a search budget); an **auto-router** answers with a free Groq model first and escalates to Claude only when the self-check fails
+- **Tool calling**: a hand-written tool loop (calculator, date) with one adapter for Claude and one for OpenAI-compatible APIs; the calculator parses expressions safely instead of using `eval()`
 - **LLM-as-judge evals in GitHub Actions** that caught a silent bug costing 20 points and showed reranking *hurt* accuracy (90% vs 98%)
 - **Langfuse** tracing, private uploads, an OPT dates calculator, **85 tests**; live on Render + Neon
 
@@ -184,6 +210,10 @@ flowchart LR
 
 <table align="center">
 <tr><td><b>🤖 GenAI & LLMs</b></td><td>
+<img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=flat-square" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Tool%20Calling-5B21B6?style=flat-square" alt="Tool Calling"/>
+<img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="Model Context Protocol (MCP)"/>
+<img src="https://img.shields.io/badge/Human--in--the--loop-4C1D95?style=flat-square" alt="Human-in-the-loop"/>
 <img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" alt="RAG"/>
 <img src="https://img.shields.io/badge/LlamaIndex-6E40C9?style=flat-square" alt="LlamaIndex"/>
 <img src="https://img.shields.io/badge/NeMo%20Guardrails-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NeMo Guardrails"/>
@@ -223,6 +253,7 @@ flowchart LR
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 </td></tr>
 </table>
@@ -264,10 +295,12 @@ flowchart LR
 
 ## 🌱 Right Now
 
+- 🤖 Shipped **[Job Copilot](https://job-copilot-ten-kappa.vercel.app)**: an AI agent that scores and tailors resumes against job posts, with human approval, honesty checks and evals in CI
 - 🚀 Shipped **[DocuMind](https://documind-ui-fp79.onrender.com)**: live, cited Q&A over the USCIS Policy Manual, 98% on its eval set, with a self-check and a free-model-first route
+- 🔌 Built an **MCP server** for Claude Desktop and a no-framework tool-calling loop to learn agents from first principles
 - ⚙️ Built **[blobstore](https://github.com/Girishpuppala/blobstore)** and **[goswitch](https://github.com/Girishpuppala/goswitch)** in Go to go deeper on storage and concurrency
-- 🧠 Going deeper on **AI agents** and **LLM evaluation at scale**
-- 💬 Ask me about **RAG, hybrid search, LLM evaluation, Go concurrency, or MLOps on AWS**
+- 🧠 Next: rebuilding Job Copilot's agent loop in **LangGraph** to compare it with the hand-written one, and **LLM evaluation at scale**
+- 💬 Ask me about **AI agents, RAG, hybrid search, LLM evaluation, Go concurrency, or MLOps on AWS**
 
 ---
 
