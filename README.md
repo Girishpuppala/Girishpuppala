@@ -72,7 +72,7 @@ class Girish:
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td colspan="3" width="50%" valign="top">
 
 ### 🤖 [Job Copilot](https://github.com/Girishpuppala/job-copilot)
 **An AI agent for job hunting that does the work, not just answers questions**
@@ -95,9 +95,7 @@ Paste a job post and it checks the role (visa, level, years), scores your resume
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td colspan="3" width="50%" valign="top">
 
 ### 📚 [DocuMind](https://github.com/Girishpuppala/documind)
 **Cited Q&A over the 2,840-page USCIS Policy Manual**
@@ -122,7 +120,9 @@ Ask a question in plain English and get an answer with **chapter, section and pa
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" width="33%" valign="top">
 
 ### 🔀 [llm-gateway](https://github.com/Girishpuppala/llm-gateway)
 **One API for OpenAI, Claude and local Ollama models**
@@ -142,9 +142,7 @@ A single FastAPI chat endpoint that lets any app switch between cloud and local 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td colspan="2" width="33%" valign="top">
 
 ### 🗄️ [blobstore](https://github.com/Girishpuppala/blobstore)
 **Content-addressed storage in Go, built for AI pipelines**
@@ -162,7 +160,7 @@ Every file is stored once, named by its hash. Identical uploads are free and dow
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+<td colspan="2" width="33%" valign="top">
 
 ### 🔌 [goswitch](https://github.com/Girishpuppala/goswitch)
 **A concurrent Ethernet switch in Go, built to study systems under load**
