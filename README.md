@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Girish%20Kumar%20Puppala&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20RAG%20%C2%B7%20Generative%20AI%20%C2%B7%20MLOps%20on%20AWS&descSize=17&descAlignY=58" alt="Girish Kumar Puppala, AI/ML Engineer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Girish%20Kumar%20Puppala&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20AI%20Agents%20%C2%B7%20RAG%20%C2%B7%20MLOps%20on%20AWS&descSize=17&descAlignY=58" alt="Girish Kumar Puppala, AI/ML Engineer" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/Girishpuppala">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=2C9C8F&center=true&vCenter=true&width=600&lines=Building+AI+agents+that+do+the+work;Building+RAG+systems+that+cite+sources;Hybrid+search%3A+BM25+%2B+vectors+%2B+rerank;LLM+evaluation%2C+guardrails+%26+tracing;MLOps+on+AWS+SageMaker" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=2C9C8F&center=true&vCenter=true&width=600&lines=Building+AI+agents+that+do+the+work;Building+RAG+systems+that+cite+sources;Hybrid+search%3A+BM25+%2B+vectors+%2B+RRF;LLM+evaluation%2C+guardrails+%26+tracing;MLOps+on+AWS+SageMaker" alt="Typing intro"/>
   </a>
 </p>
 
@@ -27,7 +27,7 @@ class Girish:
     role        = "AI/ML Engineer @ J.P. Morgan Chase"
     location    = "Ohio, USA"
     focus       = ["AI Agents", "RAG", "Hybrid Search", "LLM Evaluation", "MLOps"]
-    stack       = ["Python", "Go", "LlamaIndex", "Qdrant", "FastAPI", "AWS SageMaker", "PySpark"]
+    stack       = ["Python", "Go", "Claude API", "LlamaIndex", "Qdrant", "FastAPI", "AWS SageMaker", "PySpark"]
     education   = "MS Computer Science, University of Dayton (2025)"
     certified   = ["AWS Certified Solutions Architect – Associate",
                    "GitHub Certified: Agentic AI Developer"]
@@ -181,6 +181,28 @@ MAC learning, flooding, aging and per-port bounded queues at simulated line rate
 </table>
 
 <details>
+<summary><b>🤖 How Job Copilot's agent works (click to expand)</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    U[Job post] --> M{Claude picks<br/>the next tool}
+    M -->|read| R[read_job_post +<br/>record_job_details]
+    M -->|score| S[score_resume<br/>hybrid retrieval]
+    M -->|rewrite| T[tailor_resume<br/>honesty checks]
+    M -->|act| A{Approve?}
+    A -->|yes| W[track_application /<br/>save_outreach_draft]
+    A -->|no| M
+    R --> M
+    S --> M
+    T --> M
+    W --> M
+    M -->|done| F[Score, gaps +<br/>tailored PDF]
+```
+
+</details>
+
+<details>
 <summary><b>🔍 How DocuMind answers a question (click to expand)</b></summary>
 <br/>
 
@@ -203,7 +225,7 @@ flowchart LR
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,go,java,js,fastapi,docker,aws,postgres,mysql,redis,sklearn,git,github,gitlab,linux,bash,vscode&perline=9" alt="Tech stack icons"/>
+  <img src="https://skillicons.dev/icons?i=py,go,java,js,fastapi,nextjs,docker,aws,postgres,mysql,redis,sklearn,git,github,gitlab,linux,bash,vscode&perline=9" alt="Tech stack icons"/>
 </p>
 
 <table align="center">
@@ -304,7 +326,7 @@ flowchart LR
 
 ## 🤝 Let's Connect
 
-I'm open to **AI/ML Engineering roles** and happy to collaborate on RAG, evaluation and MLOps projects.
+I'm open to **AI/ML Engineering roles** and happy to collaborate on AI agents, RAG, evaluation and MLOps projects.
 If you're hiring or building something interesting, **[message me on LinkedIn](https://www.linkedin.com/in/girishkumar9010/)**.
 
 <p align="center">
