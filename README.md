@@ -79,7 +79,7 @@ class Girish:
 
 Paste a job post and it checks the role (visa, level, years), scores your resume requirement by requirement, **tailors it inside your own PDF** without inventing anything, drafts outreach and tracks the application. It asks before it changes anything.
 
-**▶ [Try the live demo](https://job-copilot-ten-kappa.vercel.app)** · **118 tests + 4 eval suites** in CI · **$0.004** per full run on Haiku
+**▶ [Try the live demo](https://job-copilot-ten-kappa.vercel.app)** · **121 tests + 4 eval suites** in CI · **$0.004** per full run on Haiku
 
 - **Hand-written agent loop**, no framework: streaming tool calls over the Claude API, 8 tools, step and tool-call budgets
 - **Human in the loop**: tracker changes and outreach drafts pause for Approve / Reject
